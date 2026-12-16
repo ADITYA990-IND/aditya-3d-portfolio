@@ -48,6 +48,4 @@ Content lives in `src/data/`.
 - [GitHub](https://github.com/ADITYA990-IND)
 - chourasiyaadityaraj@gmail.com
 
-## Credits and License
 
-Adapted from [3d-portfolio](https://github.com/Naresh-Khatri/3d-portfolio) by Naresh Khatri, under the [MIT License](LICENSE).
