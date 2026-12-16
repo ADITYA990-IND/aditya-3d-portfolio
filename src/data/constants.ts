@@ -47,7 +47,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "Python",
     shortDescription: "import brain; print('ship it')",
     color: "#3776ab",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+    icon: "/assets/skills/python.svg",
     keyboardColor: "#2b6cb0",
   },
   [SkillNames.JAVA]: {
@@ -56,7 +56,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "Java",
     shortDescription: "write once, debug everywhere ☕",
     color: "#f89820",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg",
+    icon: "/assets/skills/java.svg",
     keyboardColor: "#e8760c",
   },
   [SkillNames.JS]: {
@@ -65,7 +65,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "JavaScript",
     shortDescription: "makes the web move",
     color: "#f0db4f",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
+    icon: "/assets/skills/javascript.svg",
     keyboardColor: "#ff9408",
   },
   [SkillNames.TS]: {
@@ -74,7 +74,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "TypeScript",
     shortDescription: "JavaScript, but with a seatbelt",
     color: "#007acc",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
+    icon: "/assets/skills/typescript.svg",
     keyboardColor: "#008fd5",
   },
   [SkillNames.HTML]: {
@@ -83,7 +83,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "HTML5",
     shortDescription: "the skeleton of every page",
     color: "#e34f26",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg",
+    icon: "/assets/skills/html5.svg",
     keyboardColor: "#e34f26",
   },
   [SkillNames.CSS]: {
@@ -92,7 +92,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "CSS3",
     shortDescription: "centering divs since forever",
     color: "#1572b6",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg",
+    icon: "/assets/skills/css3.svg",
     keyboardColor: "#1572b6",
   },
   [SkillNames.REACT]: {
@@ -101,7 +101,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "React",
     shortDescription: "components all the way down",
     color: "#61dafb",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+    icon: "/assets/skills/react.svg",
     keyboardColor: "#00cce8",
   },
   [SkillNames.NEXTJS]: {
@@ -110,7 +110,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "Next.js",
     shortDescription: "React, ready for production",
     color: "#888888",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg",
+    icon: "/assets/skills/nextjs.svg",
     keyboardIcon: "/assets/keyboard/logos/nextjs.svg",
     keyboardColor: "#333537",
   },
@@ -120,7 +120,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "Node.js",
     shortDescription: "JavaScript on the server",
     color: "#6cc24a",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg",
+    icon: "/assets/skills/nodejs.svg",
     keyboardColor: "#00952c",
   },
   [SkillNames.TAILWIND]: {
@@ -129,7 +129,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "Tailwind CSS",
     shortDescription: "utility classes, fast UI",
     color: "#38bdf8",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg",
+    icon: "/assets/skills/tailwindcss.svg",
     keyboardColor: "#00bfd8",
   },
   [SkillNames.MONGODB]: {
@@ -138,7 +138,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "MongoDB",
     shortDescription: "documents over tables",
     color: "#47a248",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg",
+    icon: "/assets/skills/mongodb.svg",
     keyboardColor: "#00a35c",
   },
   [SkillNames.MYSQL]: {
@@ -147,7 +147,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "MySQL",
     shortDescription: "SELECT * FROM skills;",
     color: "#4479a1",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
+    icon: "/assets/skills/mysql.svg",
     keyboardColor: "#00618a",
   },
   [SkillNames.SQLITE]: {
@@ -156,7 +156,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "SQLite",
     shortDescription: "a whole database in one file",
     color: "#0f80cc",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg",
+    icon: "/assets/skills/sqlite.svg",
     keyboardColor: "#0f80cc",
   },
   [SkillNames.FIREBASE]: {
@@ -165,7 +165,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "Firebase",
     shortDescription: "auth and data, sorted",
     color: "#ffca28",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg",
+    icon: "/assets/skills/firebase.svg",
     keyboardColor: "#ff9100",
   },
   [SkillNames.GIT]: {
@@ -174,7 +174,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "Git",
     shortDescription: "commit early, commit often",
     color: "#f1502f",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
+    icon: "/assets/skills/git.svg",
     keyboardColor: "#ff4622",
   },
   [SkillNames.GITHUB]: {
@@ -183,8 +183,8 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "GitHub",
     shortDescription: "where the code lives",
     color: "#8b949e",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg",
-    keyboardIcon: "https://cdn.simpleicons.org/github/FFFFFF",
+    icon: "/assets/skills/github.svg",
+    keyboardIcon: "/assets/skills/github-white.svg",
     keyboardColor: "#24292f",
   },
   [SkillNames.DOCKER]: {
@@ -193,7 +193,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "Docker",
     shortDescription: "works on my container 🐳",
     color: "#2496ed",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg",
+    icon: "/assets/skills/docker.svg",
     keyboardColor: "#009fe8",
   },
   [SkillNames.VSCODE]: {
@@ -202,7 +202,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "VS Code",
     shortDescription: "home base for code",
     color: "#007acc",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg",
+    icon: "/assets/skills/vscode.svg",
     keyboardColor: "#1f6fb2",
   },
   [SkillNames.FIGMA]: {
@@ -211,7 +211,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "Figma",
     shortDescription: "design first, then build",
     color: "#a259ff",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg",
+    icon: "/assets/skills/figma.svg",
     keyboardColor: "#2c2c2c",
   },
   [SkillNames.SKLEARN]: {
@@ -220,7 +220,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "Scikit-Learn",
     shortDescription: "fit, predict, repeat",
     color: "#f7931e",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg",
+    icon: "/assets/skills/scikitlearn.svg",
     keyboardColor: "#3499cd",
   },
   [SkillNames.PREMIERE]: {
@@ -229,7 +229,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "Premiere Pro",
     shortDescription: "cuts, transitions, done",
     color: "#9999ff",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/premierepro/premierepro-original.svg",
+    icon: "/assets/skills/premierepro.svg",
     keyboardColor: "#2a0a4a",
   },
   [SkillNames.PHOTOSHOP]: {
@@ -238,7 +238,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "Photoshop",
     shortDescription: "pixel perfect edits",
     color: "#31a8ff",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg",
+    icon: "/assets/skills/photoshop.svg",
     keyboardColor: "#001e36",
   },
   [SkillNames.ILLUSTRATOR]: {
@@ -247,7 +247,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "Illustrator",
     shortDescription: "vectors that scale",
     color: "#ff9a00",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg",
+    icon: "/assets/skills/illustrator.svg",
     keyboardColor: "#330000",
   },
   [SkillNames.CANVA]: {
@@ -256,7 +256,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     label: "Canva",
     shortDescription: "quick creatives for outreach",
     color: "#00c4cc",
-    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg",
+    icon: "/assets/skills/canva.svg",
     keyboardColor: "#7d2ae8",
   },
 };
