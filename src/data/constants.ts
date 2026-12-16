@@ -102,6 +102,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "components all the way down",
     color: "#61dafb",
     icon: "/assets/skills/react.svg",
+    keyboardIcon: "/assets/skills/react-white.svg",
     keyboardColor: "#00cce8",
   },
   [SkillNames.NEXTJS]: {
@@ -130,6 +131,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "utility classes, fast UI",
     color: "#38bdf8",
     icon: "/assets/skills/tailwindcss.svg",
+    keyboardIcon: "/assets/skills/tailwindcss-white.svg",
     keyboardColor: "#00bfd8",
   },
   [SkillNames.MONGODB]: {
@@ -139,6 +141,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "documents over tables",
     color: "#47a248",
     icon: "/assets/skills/mongodb.svg",
+    keyboardIcon: "/assets/skills/mongodb-white.svg",
     keyboardColor: "#00a35c",
   },
   [SkillNames.MYSQL]: {
@@ -148,6 +151,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "SELECT * FROM skills;",
     color: "#4479a1",
     icon: "/assets/skills/mysql.svg",
+    keyboardIcon: "/assets/skills/mysql-white.svg",
     keyboardColor: "#00618a",
   },
   [SkillNames.SQLITE]: {
@@ -175,6 +179,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "commit early, commit often",
     color: "#f1502f",
     icon: "/assets/skills/git.svg",
+    keyboardIcon: "/assets/skills/git-white.svg",
     keyboardColor: "#ff4622",
   },
   [SkillNames.GITHUB]: {
@@ -194,6 +199,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "works on my container 🐳",
     color: "#2496ed",
     icon: "/assets/skills/docker.svg",
+    keyboardIcon: "/assets/skills/docker-white.svg",
     keyboardColor: "#009fe8",
   },
   [SkillNames.VSCODE]: {
