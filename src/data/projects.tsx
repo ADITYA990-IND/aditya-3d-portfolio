@@ -54,85 +54,82 @@ export type Project = {
   github?: string;
   live: string;
 };
-const details = (year: string, points: string[]) => (
-  <div>
-    <TypographyP className="font-mono text-center">{year}</TypographyP>
-    <ul className="list-disc ml-5 space-y-3 font-mono">
-      {points.map((point) => (
-        <li key={point}>{point}</li>
-      ))}
-    </ul>
-  </div>
-);
-
-const projects: Project[] = [
-  {
-    id: "guardiq",
-    category: "AI road safety assistant",
-    title: "Guard IQ",
-    src: "/assets/projects-screenshots/guardiq.svg",
-    screenshots: [],
-    skills: {
-      frontend: [brand("React", "react-mono.svg"), text("Gemini AI", "AI"), brand("Firebase", "firebase-mono.svg")],
-      backend: [],
-    },
-    // add your links here; "#" hides the button
-    live: "#",
-    content: details("2026", [
-      "Engineered an AI-powered smart driving assistant integrating advanced ADAS features for real-time road safety analytics.",
-      "Implemented secure user data management with Firebase alongside a high-performance, dynamic user interface.",
-    ]),
-  },
-  {
-    id: "arogya",
-    category: "Healthcare assistant",
-    title: "Arogya Mitra AI",
-    src: "/assets/projects-screenshots/arogya.svg",
-    screenshots: [],
-    skills: {
-      frontend: [brand("Python", "python-mono.svg"), text("Streamlit", "St"), text("NLP", "NLP")],
-      backend: [],
-    },
-    // add your links here; "#" hides the button
-    live: "#",
-    content: details("2025 – Present", [
-      "Built an AI healthcare platform utilizing natural language processing for real-time symptom analysis and medical insights.",
-      "Developed a responsive, multilingual user interface supporting regional languages to bridge healthcare accessibility barriers.",
-    ]),
-  },
-  {
-    id: "sentiment",
-    category: "Machine learning",
-    title: "Twitter Sentiment Analysis",
-    src: "/assets/projects-screenshots/sentiment.svg",
-    screenshots: [],
-    skills: {
-      frontend: [brand("Python", "python-mono.svg"), text("Scikit-Learn", "SK")],
-      backend: [],
-    },
-    // add your links here; "#" hides the button
-    live: "#",
-    content: details("2026", [
-      "Developed a predictive Machine Learning system to analyze and classify live social media feeds into distinct sentiment categories.",
-      "Optimized data preprocessing pipelines, including tokenization and vectorization, to ensure high prediction accuracy metrics.",
-    ]),
-  },
-  {
-    id: "spam",
-    category: "Natural language processing",
-    title: "Spam Email Classifier",
-    src: "/assets/projects-screenshots/spam.svg",
-    screenshots: [],
-    skills: {
-      frontend: [brand("Python", "python-mono.svg"), text("NLP", "NLP"), text("Predictive Modeling", "ML")],
-      backend: [],
-    },
-    // add your links here; "#" hides the button
-    live: "#",
-    content: details("2026", [
-      "Built a text classification system utilizing Natural Language Processing (NLP) to detect and filter out malicious or spam emails.",
-      "Trained predictive models on structured datasets to maximize classification precision and lower false-positive rates.",
-    ]),
-  },
+// [title, category, description, tech stack]
+const list = [
+  ["3D Portfolio", "Portfolio website",
+    "Interactive 3D personal portfolio website",
+    "Three.js, React, JavaScript"],
+  ["Portfolio Genie AI", "LLM fine-tuning",
+    "Local LLM Supervised Fine-Tuning (SFT) pipeline with hybrid deterministic guardrails and premium dashboard UI",
+    "Python, Transformers, TRL, Streamlit"],
+  ["EcoSort AI", "Waste sorting dashboard",
+    "Autonomous waste sorting gateway & telemetry dashboard with live threshold alerts and cluster hardware diagnostics.",
+    "React (TS), EmailJS, Tailwind CSS"],
+  ["Guard IQ", "Road safety assistant",
+    "AI-powered road safety & smart driving assistant with ADAS features",
+    "React, Gemini AI, Firebase"],
+  ["Arogya Mitra AI", "Healthcare assistant",
+    "Smart healthcare accessibility assistant powered by AI",
+    "Python, Streamlit, AI"],
+  ["Quick Rescue", "Emergency response",
+    "Emergency response & rescue management platform",
+    "Full Stack"],
+  ["ChronoTrack", "Chrome extension",
+    "Chrome extension for real-time time tracking and detailed productivity analytics",
+    "JavaScript, HTML, CSS, Chrome API"],
+  ["SyncDoc", "Collaborative editor",
+    "Real-time collaborative document editor supporting seamless multi-user editing",
+    "React, Node.js, WebSockets"],
+  ["Talkive", "Chat application",
+    "Real-time chat application with instant messaging and dynamic UI",
+    "Node.js, Express, Socket.io"],
+  ["API Gateway Hub", "Backend system",
+    "Backend API integration system for unified data fetching and routing",
+    "Node.js, Express, REST APIs"],
+  ["Music Player", "Web app",
+    "Interactive JavaScript music player with modern UI",
+    "HTML, CSS, JavaScript"],
+  ["Build A Calculator", "Web app",
+    "Responsive calculator application with clean design",
+    "HTML, CSS, JavaScript"],
+  ["Twitter Sentiment Analysis", "Machine learning",
+    "Machine Learning-based sentiment prediction system",
+    "Python, ML"],
+  ["Spam Email Classifier", "Natural language processing",
+    "AI/ML model to classify spam & legitimate emails",
+    "Python, NLP"],
+  ["Poshan Mitra AI", "Child nutrition",
+    "AI-Powered Child Nutrition & Early At-Risk Malnutrition (SAM/MAM) Detection System",
+    "React, TypeScript, Tailwind CSS, Firebase, Google Gemini API"],
 ];
+
+const logos: Record<string, string> = {
+  React: "react-mono.svg",
+  Python: "python-mono.svg",
+  Firebase: "firebase-mono.svg",
+};
+const colors = ["#1d4ed8", "#047857", "#6d28d9", "#b45309", "#be123c"];
+
+// makes a cover image from the title, so no image files are needed
+const cover = (title: string, color: string) => {
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800"><rect width="1200" height="800" fill="${color}"/><text x="600" y="420" fill="white" font-family="sans-serif" font-size="72" text-anchor="middle">${title}</text></svg>`;
+  return `data:image/svg+xml,${encodeURIComponent(svg)}`;
+};
+
+const projects: Project[] = list.map(([title, category, description, tech], i) => ({
+  id: title,
+  title,
+  category,
+  src: cover(title, colors[i % colors.length]),
+  screenshots: [],
+  skills: {
+    frontend: tech
+      .split(", ")
+      .map((t) => (logos[t] ? brand(t, logos[t]) : text(t, t.slice(0, 2)))),
+    backend: [],
+  },
+  live: "#",
+  content: <TypographyP className="font-mono">{description}</TypographyP>,
+}));
+
 export default projects;
